@@ -59,3 +59,9 @@
 - [ ] J-Rent 側の窓口(確認事項の問い合わせ先)
 - **J-Rent への問い合わせ一覧を送付済み(2026-11-20)。回答期限 11/27**。20項目:https://claude.ai/artifact/CzhfsZDVi5HMWw1R31FBDN(2026-11-20 作成。確認事項 Q 番号との対応:J-01=Q-01, J-02=Q-02, J-03=Q-23, J-04=Q-20, J-05=Q-28, J-06=Q-03, J-07=Q-05, J-08=Q-06, J-09=Q-15, J-10=Q-18, J-11=Q-24, J-12=Q-12, J-13=Q-26, J-14=Q-17, J-15=Q-14, J-16=Q-29, J-17=Q-21, J-18=Q-22, J-19=Q-09, J-20=取込テスト)
 - 2026-11-25:ライフ様(業務部門)への確認事項は送付済み(ユーザー確認)。回答待ち
+
+## 追加見積の依頼(2026-11-30)
+- ライフから移行データ作成の追加見積の依頼。対象は**入居中の契約情報**(ユーザー)
+- J-Rent のレイアウトは未受領 → 概算(幅あり)で出し、定義書受領後に確定する方針を提案
+- 現行の関連テーブル(FudosanDB):M_NYUKYO(55項目)・M_NYUKYO_KEIYAKU_JOHO(13)・M_KEIYAKUSHA(72)・M_KEIYAKUSHA_HOSHONIN(51)・M_KEIYAKUSHA_DOKYOSHA(26)・M_NYUKYO_CAR(20)・M_NYUKYO_HOKEN_JOHO(20)・M_KEIYAKUSHA_SEIKYU_KOZA(23)・M_KEIYAKU_KOSHIN(22)・M_HEYA_SEIKYU 等
+- 概算(Claude 試算):標準 17 人日・幅 12〜25.5 人日。前提・含まないもの(請求/入金履歴・滞納・退去済み・更新履歴)は要確認
