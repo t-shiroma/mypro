@@ -28,7 +28,7 @@
 | 2026-11-27 | session_01GybB73XSbnbtbrYzXD7ec2 | ryus-apps | ② 制度の土台 + 1か月単位の変形労働時間制(labor-systems-design.md §3・§4、17〜22人日)。develop 向け・PR を分けて積む | **#41・#42・#43 すべてマージ済み**(② 完了) |
 | 2026-11-27 | session_01GybB73hueUPVwZ4bGYnNeq | work-app | 契約書作成機能:種類ごとの Word ひな形(差し込み項目・版管理)→ 顧客/契約データを差し込んで docx 出力、作成履歴の保存。main 向け | **#199 マージ済み** |
 | 2026-11-27 | session_01GybB73MYHrTipitykw934C | ryus-apps | シフト表の日ごと表示(ガントチャート・30分ごとの人数)。develop 向け | **#47 マージ済み** |
-| 2026-11-30 | session_01GybB72ngbyqHEaQdc5jvEe | work-app | 経費精算:承認済み履歴/受け渡し(準備中→準備完了→渡しました→受け取りました)/精算書PDF(申請日・承認日・受け取り日)。サンプルを見せてから push。main 向け | 作業中 |
+| 2026-11-30 | session_01GybB72ngbyqHEaQdc5jvEe | work-app | 経費精算:承認済み履歴/受け渡し(準備中→準備完了→渡しました→受け取りました)/精算書PDF(申請日・承認日・受け取り日)。サンプルを見せてから push。main 向け | **PR #203** |
 | 2026-11-30 | session_01GybB71W9AYuhpEdktdNyLa | ryus-apps | ⑤ 休暇と端数(打刻の丸め案③・夏季休暇の按分・時間休・変形の年休)。develop 向け・PR を分けて積む | 作業中 |
 
 ## 運用ルール
