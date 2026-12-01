@@ -45,3 +45,4 @@
 
 - 依頼後20分ほどで get_session を見て、push 前の本人 OK 待ち(BLOCKED)で止まっていればすぐユーザーに知らせる(2026-11-24)
 | 2026-12-01 | session_01GybB72TRUYG19aNP83Dx82 | work-app | AI確かめの「直し方の案」を修正案として取り込めるように(WA-DOC3) | 作業中 |
+| 2026-12-01 | session_01GybB6yCEqWDbSkM4mBttLW | work-app | 退職予定の社員を退職日まで在籍扱いにする(WA-RET) | 作業中 |
