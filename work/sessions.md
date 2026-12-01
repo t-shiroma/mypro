@@ -44,3 +44,4 @@
 - PR を知らせる前に、`git ls-remote origin refs/pull/<番号>/head` で PR の head が最新コミットを指していることを確認する(2026-11-20 の #31 の教訓)。
 
 - 依頼後20分ほどで get_session を見て、push 前の本人 OK 待ち(BLOCKED)で止まっていればすぐユーザーに知らせる(2026-11-24)
+| 2026-12-01 | session_01GybB72TRUYG19aNP83Dx82 | work-app | AI確かめの「直し方の案」を修正案として取り込めるように(WA-DOC3) | 作業中 |
