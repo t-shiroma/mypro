@@ -31,7 +31,7 @@
 | 2026-11-30 | session_01GybB72ngbyqHEaQdc5jvEe | work-app | 経費精算:承認済み履歴/受け渡し(準備中→準備完了→渡しました→受け取りました)/精算書PDF(申請日・承認日・受け取り日)。サンプルを見せてから push。main 向け | **#203 マージ済み** |
 | 2026-11-30 | session_01GybB71W9AYuhpEdktdNyLa | ryus-apps | ⑤ 休暇と端数(打刻の丸め案③・夏季休暇の按分・時間休・変形の年休)。develop 向け・PR を分けて積む | **#50・#51 マージ済み**(S-1/S-2 保留) |
 | 2026-11-30 | session_01GybB6xyDVvv2c3EVq1A84U | ryus-apps | ④ 保育園オプション(配置基準・常勤換算・処遇改善の集計)。develop 向け・PR を分けて積む | **#52・#53・#54 マージ済み**(④ 完了) |
-| 2026-11-30 | session_01GybB6zNktF9uE9uHYhsWqj | work-app | 契約書ひな形のデータ化(規程と同じ条文の形・差し込み項目・プレビュー・Word/PDF 出力・既存 Word の取り込み)。まず設計と画面案を見せて止まる。main 向け | 作業中 |
+| 2026-11-30 | session_01GybB6zNktF9uE9uHYhsWqj | work-app | 契約書ひな形のデータ化(規程と同じ条文の形・差し込み項目・プレビュー・Word/PDF 出力・既存 Word の取り込み)。まず設計と画面案を見せて止まる。main 向け | **#206・#208・#209 マージ済み**(完了) |
 | 2026-11-30 | session_01GybB727dr1Yz2AWvccwQCw | okinawa-stay-manager-v2 | テスト結果の指摘対応:PR-1 計算(No.31 課税標準額合計の不一致・計算書表示・課税区分変更)と入力チェック/PR-2 画面の統一(パスワード表示等)。develop 向け | 作業中 |
 | 2026-11-30 | session_01GybB6zUwx1qemavkPvwQK5 | work-app | Acronis の販売状況(Account Management API v2 で取り込み・顧客と結び付け・使用量の推移・単価で月額目安)。偽データで先に作る。まず設計と画面案。main 向け | 作業中 |
 
