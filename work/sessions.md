@@ -48,3 +48,4 @@
 | 2026-12-01 | session_01GybB6yCEqWDbSkM4mBttLW | work-app | 退職予定の社員を退職日まで在籍扱いにする(WA-RET) | 作業中 |
 | 2026-12-01 | session_01GybB6z7PfpMkf7S8MJevAM | work-app | 契約書 AI 確かめ直しで指摘が出続ける問題(WA-DOC4) | 作業中 |
 | 2026-12-01 | session_01GybB727dr1Yz2AWvccwQCw(再開) | okinawa-stay-manager-v2 | 郵便番号データの同梱(OS-06) | 作業中 |
+| 2026-12-01 | session_01GybB6zyecTXWW76wySRj3U | okinawa-stay-manager-v2 | 納付書(県のツールと同じ3枚続き)の出力(OS-07)・宛先の那覇一本化は別 PR で保留 | 作業中 |
