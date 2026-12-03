@@ -87,3 +87,4 @@ OS-09,宿泊税SaaS,ダッシュボードの拡充 第1段(収入総額・宿泊
 OS-10,宿泊税SaaS,リリース PR #48(develop→main)のコンフリクト解消:#47 が squash されたため履歴合わせを merge commit で再実施,完了,Claude,,#48 を merge commit でマージ(main 7cef80e)。本番デプロイはタグ+Deploy (manual)。#50 マージ済み・#48 のコンフリクト解消(CI 待ち→merge commit でマージ)。12/3。main の未取り込みは #35・#29(どちらも develop の squash)で develop 側が正。PR #50(develop・merge commit 必須)を作成→マージ後に #48 を merge commit で。必ず Create a merge commit でマージ
 WA-DOC5,work-app(社内),契約書のひな形をデータ方式だけにする(Word 方式をやめる),作業中,Claude,,実装済み・push と PR の前で OK 待ち(DB変更なし。Word の新規作成/作成を 410/409・データに取り込むは残す)。12/3 ユーザー決定「Word 方式は削除してよい。すべてデータ方式」。新規の Word 作成・アップロードを止め、データに取り込むは残す。作成済み契約書は消さない・物理削除はしない。委任中・main 向け
 WA-DOC6,work-app(社内),取り込んだ契約書で第1項が空になり2項から始まる不具合(Word の「第1条」だけの行),作業中,Claude,,"12/3 報告。regulationBody.ts assembleRegulation が見出しだけの条行でも空の第1項を作る。取り込みの修正+既存の下書きの「空の第1項を詰める」を依頼・main 向け"
+WA-CUS1,work-app(社内),個人の顧客に郵便番号・住所・電話を持たせ、契約書の顧客住所などに入れる,作業中,Claude,,"12/3 報告: 個人の顧客は住所を登録できず契約書の顧客住所が空。顧客代表者=本人の氏名の案で確認。委任中・main 向け"
