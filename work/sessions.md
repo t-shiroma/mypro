@@ -52,3 +52,4 @@
 | 2026-12-03 | session_01GybB73JN3f2rMt6CuN9nkQ | work-app | 給与連携の欠勤を日数から時間に(WA-PAY2) | 作業中 |
 | 2026-12-03 | session_01GybB6yUGEypXux7awHrRw4 | work-app | 時刻の盤の翌日の時刻を 36〜41 時まで(WA-TIME) | 作業中 |
 | 2026-12-03 | session_01GybB73e5TpP4sWwz3fgwtA | okinawa-stay-manager-v2 | ダッシュボード拡充 第1段(OS-09) | 作業中 |
+| 2026-12-03 | session_01GybB6yxYMCU2whPPmo3oRv | work-app | 契約書ひな形をデータ方式だけに・Word 方式をやめる(WA-DOC5) | 作業中 |
