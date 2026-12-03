@@ -51,3 +51,4 @@
 | 2026-12-01 | session_01GybB6zyecTXWW76wySRj3U | okinawa-stay-manager-v2 | 納付書(県のツールと同じ3枚続き)の出力(OS-07)・宛先の那覇一本化は別 PR で保留 | 作業中 |
 | 2026-12-03 | session_01GybB73JN3f2rMt6CuN9nkQ | work-app | 給与連携の欠勤を日数から時間に(WA-PAY2) | 作業中 |
 | 2026-12-03 | session_01GybB6yUGEypXux7awHrRw4 | work-app | 時刻の盤の翌日の時刻を 36〜41 時まで(WA-TIME) | 作業中 |
+| 2026-12-03 | session_01GybB73e5TpP4sWwz3fgwtA | okinawa-stay-manager-v2 | ダッシュボード拡充 第1段(OS-09) | 作業中 |
