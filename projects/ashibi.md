@@ -61,3 +61,5 @@
 ## マルチテナント化(2026-12-04 決定)
 - これまで: コード1つ・団体ごとに別の環境(サーバー/DB)。tenants/<団体>/site.json・setup.sql・.env の TENANT。
 - ユーザー決定: お試し開始前の今のうちにマルチテナント化する。設計書 → 確認 → 段階的な PR(session_01GybB73PWMvDgnhDZZeoDsR)。
+- 設計(docs/multi-tenant.md): ホスト名で団体を決める・18テーブルに tenant_id+RLS・DB ロールを分ける(今は postgres 接続で RLS が効かない)・複合外部キー・site.json を DB へ。PR 11本・約22人日(分離の本体のみ約9・運営者画面後回しで約16)。
+- 12/4 決定(おすすめどおり): アカウント団体ごと/当面 ashibi.ryus-apps.jp/独自ドメインなし/お試し環境は作り直し(KAGOYA にデータが無いことをユーザーが確認)/設定編集は運営者のみ/Resend 1キー・差出人は団体ごと/console は2FA必須・IP制限は任意(既定なし)。
