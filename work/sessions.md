@@ -54,3 +54,4 @@
 | 2026-12-03 | session_01GybB73e5TpP4sWwz3fgwtA | okinawa-stay-manager-v2 | ダッシュボード拡充 第1段(OS-09) | 作業中 |
 | 2026-12-03 | session_01GybB6yxYMCU2whPPmo3oRv | work-app | 契約書ひな形をデータ方式だけに・Word 方式をやめる(WA-DOC5) | 作業中 |
 | 2026-12-04 | session_01GybB73E4LEJ4NwArh6pyet | ryus-apps | リリース前の確認手順書と develop→main の PR(RA-05) | 作業中 |
+| 2026-12-04 | session_01GybB73PWMvDgnhDZZeoDsR | ashibi | マルチテナント化(まず設計書・確認後に段階的に実装)(AS-MT) | 作業中 |

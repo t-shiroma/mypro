@@ -57,3 +57,7 @@
 - 2026-11-25 確認書(Claude Docs):スポーツ協会5項目 https://claude.ai/artifact/8zbGt6MY46DrLeduiAGvxU、青年会館13項目 https://claude.ai/artifact/NGvKppYeJohMPLEUW8LKcx。同時貸出の機能を別セッションに依頼
 - 2026-11-25 スポーツ協会の回答:会議室ABとA・Bは同時には貸さない(確定)。確認書 No.3 に記入、同時貸出機能のセッションに伝達
 - 決定(2026-11-25):施設データは現状の登録内容で進める。確認書はお試し開始時に先方へ手渡し
+
+## マルチテナント化(2026-12-04 決定)
+- これまで: コード1つ・団体ごとに別の環境(サーバー/DB)。tenants/<団体>/site.json・setup.sql・.env の TENANT。
+- ユーザー決定: お試し開始前の今のうちにマルチテナント化する。設計書 → 確認 → 段階的な PR(session_01GybB73PWMvDgnhDZZeoDsR)。
