@@ -22,7 +22,7 @@
 | P13 | SecuBase(情報セキュリティ管理SaaS) | secubase | 自社SaaS | **開発中**(Phase 1。11/06 以降停止) | 未確認 | `projects/secubase.md` |
 | P14 | 保育園向け勤怠 tsumiki(喜名保育園) | tsumiki | 受託/自社 | 要件・プロトタイプ。**ryus-apps への統合を検討** | 未確認 | 変形労働時間制。`projects/tsumiki.md` |
 | P15 | Windows デスクトップ基盤検証 | ryus-desktop-template | 技術検証 | フェーズ4完了 | — | |
-| P16 | コーポレートサイト | homepage | 社内 | 運用 | — | |
+| P16 | コーポレートサイト | homepage | 社内 | 運用 | — | 2026-12-17 専用プロジェクトへ移管 |
 
 ## 定常業務(推定・要確認)
 | 業務名 | 頻度 | 内容 | 備考 |
