@@ -93,3 +93,6 @@ Windows Server 2019 / Apache 2.4 + **mod_php(php8apache2_4.dll、Thread Safe 版
 - open PR なし。#7(警告・掲示板 SQL の修正)は develop にマージ済みで本番未反映(検証サーバーでの確認と大学との日程調整待ち)
 - 記録漏れ: #4(11/18)職員用管理画面 kanri/(Access の学務PG・入試PG を Web へ移行。未移行は3機能、マニュアル233ページ)が develop に入っている。本番公開の予定・契約は未確認
 - develop が release より先行(Web 53・Db 8)。release ブランチの運用(本番との対応)は未確認
+
+## 移管(2026-12-18)
+- 専用の Claude プロジェクトへ移管済み(ユーザー)。以降の保守・大学対応は移管先で行う。ここでは期限・タスク状況の把握だけを続ける
