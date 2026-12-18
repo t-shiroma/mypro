@@ -88,3 +88,8 @@ Windows Server 2019 / Apache 2.4 + **mod_php(php8apache2_4.dll、Thread Safe 版
   - 気づき:`php.exe -c php.ini` だけだと標準入力待ちで止まる(手順書のコマンドに -v / -m を明記する)
   - 残:php_error.log の警告(index.php 83/270/278・DaoCode.php 907・DaoKeijiban.php 793〜809)と、掲示板の年度の SQL 直結(インジェクションの恐れ)の修正 PR を提案中。リリースは大学と日程調整
   - 切り戻し用に C:\php\php-8.5.12 は当面残す
+
+## 状況確認(2026-12-18)
+- open PR なし。#7(警告・掲示板 SQL の修正)は develop にマージ済みで本番未反映(検証サーバーでの確認と大学との日程調整待ち)
+- 記録漏れ: #4(11/18)職員用管理画面 kanri/(Access の学務PG・入試PG を Web へ移行。未移行は3機能、マニュアル233ページ)が develop に入っている。本番公開の予定・契約は未確認
+- develop が release より先行(Web 53・Db 8)。release ブランチの運用(本番との対応)は未確認
